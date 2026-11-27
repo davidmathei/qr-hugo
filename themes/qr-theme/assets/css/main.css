@@ -294,6 +294,15 @@ p:has(img.contentimgfloatleft), p:has(img.contentimgfloatright){
   display: inline;
 }
 
+.pncontainer {
+
+}
+
+.plink, .nlink [
+  color: #eo3516;
+]
+
+
 /* BOXVIEW */
 
 .boxlist {

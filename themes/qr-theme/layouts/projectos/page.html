@@ -1,0 +1,17 @@
+{{ define "main" }}
+  <h1 class="pagetitle">{{ .Title }}</h1>
+  {{ .Content }}
+
+  {{ $pages := .CurrentSection.RegularPages.ByWeight }}
+  <div class="pncontainer">
+
+  {{with $pages.Prev . }}
+    <a class="plink" href="{{.RelPermalink}}">&#8656;&nbsp;{{.LinkTitle}}</a>
+  {{end}}
+  {{with $pages.Next . }}
+    <a class="nlink" href="{{.RelPermalink}}">{{.LinkTitle}}&nbsp;&#8658;</a>
+  {{end}}
+  </div>
+
+
+{{ end }}

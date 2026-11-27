@@ -3,6 +3,7 @@ date = '2026-05-10T12:33:44+01:00'
 draft = false
 title = 'Protofonia'
 sub = "Ópera"
+weight = 600
 +++
 Protofonia é um espaço artístico dedicado à experimentação que pretende desenvolver momentos de pesquisa prático-teóricas dirigidos a compositores, instrumentistas e cantores, e cuja edição de 2025 resultou num Laboratório Experimental e de Investigação Multidisciplinar com Yola Pinto, João Pacheco, Elsa Mathei e Rui Baeta, sobre de que forma se relacionam corpos entre si, com o espaço, e com os seus meios de trabalho diários (neste caso os instrumentos musicais e a voz).
 

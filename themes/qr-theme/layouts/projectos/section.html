@@ -1,7 +1,7 @@
 {{ define "main" }}
 <h2>{{.Title}}</h2>
 <div class="boxlist"><!-- size dependent grid? -->
-  {{ range .Pages }}
+  {{ range .Pages.ByWeight }}
      <div class="overviewbox">
        <a class="boxtitle" href="{{.RelPermalink}}">{{.Title}}</a>
        {{ $page := .}}

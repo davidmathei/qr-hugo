@@ -2,6 +2,7 @@
 date = '2026-05-10T12:33:44+01:00'
 draft = false
 title = 'Pássaros de lagoa'
+weight = 500
 +++
 
 No ano em que se celebraram os 250 anos de elevação de Lagoa - Algarve, a Concelho, não poderia deixar de honrar esta caminhada na companhia do olhar e reflexão de quem aqui contribui diariamente para a sua história no presente e construção do futuro, partindo do passado. Este projecto é uma sucessão de entrelaçamentos entre desafios e vontades. A convite do Município de Lagoa, a Orquestra Barroca D’Aquém Mar - vontade artística de Elsa Santos Mathei desde 2021- propõe celebrar a riqueza de Lagoa a partir da sua comunidade e partilhá-la com o universo. 

@@ -2,7 +2,7 @@
 title = "Bastien e Bastienne, Mozart"
 date = 2025-03-24T08:00:00-07:00
 draft = false
-
+weight = 100
 eventstart = 2025-04-24T20:00:00
 eventend = 2025-04-24T22:00:00
 datedesc = 'Unknown'

@@ -3,6 +3,7 @@ date = '2026-05-10T12:33:44+01:00'
 draft = false
 title = 'Conversas Inversas'
 sub = "Concerto"
+weight = 200
 +++
 
 Concerto Música-Poesia Conversas Inversas que propôs uma viagem pela palavra e revelou autores de Camões a Pessoa e Florbela Espanca,  
