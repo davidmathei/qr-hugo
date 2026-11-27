@@ -1,6 +1,6 @@
 baseURL = 'https://example.org/'
 # baseURL = 'https://www.ceusdosul.net/qr/'
-languageCode = 'pt-pt'
+locale = 'pt-pt'
 title = 'Questão Repetida'
 theme = 'qr-theme'
 contentDir = 'content'
@@ -46,37 +46,5 @@ contentDir = 'content'
     identifier = 'projectos'
     pageRef = '/projectos'
     weight = 50
-
-#  [[menus.main]]
-#    name = 'TEATRO'
-#    parent = 'projectos'
-#    pageRef = '/projectos/teatro'
-#    weight = 110
-#
-#  [[menus.main]]
-#    name = 'MÚSICA'
-#    parent = 'projectos'
-#    pageRef = '/projectos/musica'
-#    weight = 120
-#
-#  [[menus.main]]
-#    name = 'ARTES VISUAIS'
-#    parent = 'projectos'
-#    pageRef = '/projectos/artesvisuais'
-#    weight = 130
-#
-#  [[menus.main]]
-#    name = 'MULTIDISCIPLINAR'
-#    parent = 'projectos'
-#    pageRef = '/projectos/multidisciplinar'
-#    weight = 140
-#  
-#  [[menus.main]]
-#    name = 'ARTE-SOCIAL'
-#    parent = 'projectos'
-#    pageRef = '/projectos/artesocial'
-#    weight = 150
-#
-
 
 
