@@ -5,6 +5,7 @@ draft = false
 mainimage = "logogilgamesh"
 weight = 10
 credits = ["Mónica Catalá", "Questão Repetida"]
+layout = "pn_detail"
 +++
 {{% banner "gilb" %}}
 ### CATEGORIA: PALAVRA, TEATRO DE SOMBRAS E MÚSICA 

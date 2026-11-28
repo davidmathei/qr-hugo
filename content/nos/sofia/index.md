@@ -6,7 +6,7 @@ picture = 'profil.png'
 function = "Produção"
 tags = ['equipa']
 weight = 50
-layout = "equipadetail"
+layout = "pn_detail"
 +++
 Sofia Soares (Porto, 1984) {{% rfsimg "profil" %}} é produtora cultural e artista visual com percurso pautado pela articulação entre gestão operacional, mediação comunitária e criação estética. Licenciada em Design de Interiores (ESAD) e especializada em Fotografia (Instituto Português de Fotografia, Universidade Católica do Porto e Sint Lukas, Bruxelas), alia a formação artística ao planeamento e execução no setor cultural.
 

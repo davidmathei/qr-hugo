@@ -6,7 +6,7 @@ picture = 'profil.png'
 function = "Designer Gráfico"
 tags = ['equipa']
 weight = 40
-layout = "equipadetail"
+layout = "pn_detail"
 +++
 Nasceu em 1974 em Lisboa e vive actualmente em Carcavelos. {{% rfsimg "profil" %}} Licenciou-se em Design de Comunicação pela Faculdade de 
 Belas-Artes de Lisboa (1994–1999), e desde então tem desenvolvido uma carreira multifacetada nas áreas do design, ilustração e pintura. 

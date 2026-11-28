@@ -4,6 +4,7 @@ date = 2023-01-01T08:00:00-07:00
 draft = false
 mainimage = "logolugar"
 weight = 20
+layout = "pn_detail"
 +++
 {{% banner "intro" %}}
 ### CATEGORIA: PALAVRA, ILUSTRAÇÃO E MÚSICA 

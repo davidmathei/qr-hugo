@@ -6,7 +6,7 @@ picture = 'profil.png'
 function = "Ciência e cordas de tripa"
 tags = ['equipa']
 weight = 30
-layout = "equipadetail"
+layout = "pn_detail"
 +++
 David Mathei (Alemanha, 1966) estudou Física em Colónia, {{% rfsimg "profil" %}} mas mudou para o estudo de guitarra jazz na Holanda, onde teve aulas com Bob Brookmeyer, Jim Hall, Joe Pass, Ben van den Dungen e Dick de Graaf. Os anos seguintes foram repletos de big bands, pequenos
 conjuntos, bandas de pop e rock, grupos de world music, ensino e composição.

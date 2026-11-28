@@ -6,7 +6,7 @@ picture = 'profil.jpg'
 function = "Direcção Artística"
 tags = ['equipa']
 weight = 20
-layout = "equipadetail"
+layout = "pn_detail"
 +++
 
 Nascida em 1979 em Évora. {{% rfsimg "profil" %}} É licenciada em Estudos Teatrais, pela Universidade de Évora, onde teve a oportunidade de trabalhar com Luís Varela, 

@@ -5,6 +5,7 @@ draft = false
 mainimage = "logopassaros"
 weight = 30
 sub = "contemporania"
+layout = "pn_detail"
 +++
 
 _"Peça de carácter lúdico e festivo, vocalmente virtuosístico, explorando a musicalidade do canto dos pássaros que são invocados no texto, e que habitam as terras de Lagoa" (Teresa Gentil, 2023)._

@@ -6,7 +6,7 @@ picture = 'profil.png'
 function = "Direcção Artística"
 tags = ['equipa']
 weight = 10
-layout = "equipadetail"
+layout = "pn_detail"
 +++
 Iniciou os seus estudos na classe de Cravo da Escola de Música do Conservatório Nacional de Lisboa. {{% rfsimg "profil" %}} Licenciada em 
 Cravo pela ESMAE/ Porto, pós-graduada em Pianoforte pela ESMUC/Barcelona e termina os seus estudos de cravo na 

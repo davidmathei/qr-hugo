@@ -5,6 +5,7 @@ draft = false
 mainimage = "logovencer"
 weight = 60
 sub = "opera"
+layout = "pn_detail"
 +++
 _“O amor é mais invisível que o ódio. Por isso é tão importante.  
 As coisas boas são mais invisíveis, mais difíceis de ver.”_ 
