@@ -20,6 +20,15 @@
          /></a>
      </div>
   {{ end }}
-
  </div> 
+  {{ $pages := .Parent.Pages.ByWeight.Reverse }}
+
+  <div class="pncontainer">
+  {{with $pages.Prev . }}
+    <a class="plink" href="{{.RelPermalink}}">&#8656;&nbsp;{{.LinkTitle}}</a>
+  {{end}}&nbsp;
+  {{with $pages.Next . }}
+    <a class="nlink" href="{{.RelPermalink}}">{{.LinkTitle}}&nbsp;&#8658;</a>
+  {{ end }}
+  </div>
 {{ end }}
