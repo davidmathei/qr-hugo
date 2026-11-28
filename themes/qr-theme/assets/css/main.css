@@ -295,12 +295,21 @@ p:has(img.contentimgfloatleft), p:has(img.contentimgfloatright){
 }
 
 .pncontainer {
+  margin-top:1em;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
 
 }
 
-.plink, .nlink [
-  color: #eo3516;
-]
+.pncontainer a:hover {
+  text-decoration: underline;
+}
+
+.plink, .nlink {
+  color: #e85a22;
+  text-transform: uppercase;
+}
 
 
 /* BOXVIEW */

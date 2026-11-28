@@ -2,12 +2,12 @@
   <h1 class="pagetitle">{{ .Title }}</h1>
   {{ .Content }}
 
-  {{ $pages := .CurrentSection.RegularPages.ByWeight }}
+  {{ $pages := .CurrentSection.RegularPages.ByWeight.Reverse }}
   <div class="pncontainer">
 
   {{with $pages.Prev . }}
     <a class="plink" href="{{.RelPermalink}}">&#8656;&nbsp;{{.LinkTitle}}</a>
-  {{end}}
+  {{end}}&nbsp;
   {{with $pages.Next . }}
     <a class="nlink" href="{{.RelPermalink}}">{{.LinkTitle}}&nbsp;&#8658;</a>
   {{end}}
