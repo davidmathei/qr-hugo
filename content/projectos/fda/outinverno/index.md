@@ -2,6 +2,7 @@
 date = '2026-05-10T12:24:29+01:00'
 draft = false
 title = 'Festival Out-inverno/ F.O.I'
+weight = 100
 +++
 
 Este projecto surgiu da necessidade - de diversos intervenientes locais - de fazer convergir ideias artísticas e dinamizar espaços sócio-culturais importantes e que merecem uma vivência que permita uma reflexão sobre o passado, presente e futuro; e conta com 6 edições.

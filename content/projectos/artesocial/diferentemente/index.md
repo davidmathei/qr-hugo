@@ -10,7 +10,7 @@ datedesc = 'Unknown'
 publishdate = 2025-03-10T00:00:00
 locality = 'Auditório Carlos do Carmo, Lagoa'
 tags = ['artistica', 'teatro']
-
+weight = 100
 +++
 {{% banner "dif5" %}}
 ### SINOPSE:

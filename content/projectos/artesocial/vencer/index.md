@@ -2,7 +2,7 @@
 title = "Vencer O Dia"
 date = 2025-03-24T08:00:00-07:00
 draft = false
-
+weight = 1200
 +++
 _“O amor é mais invisível que o ódio. Por isso é tão importante.  
 As coisas boas são mais invisíveis, mais difíceis de ver.”_ 

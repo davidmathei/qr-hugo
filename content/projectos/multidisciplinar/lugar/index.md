@@ -7,6 +7,7 @@ publishdate = 2023-03-10T00:00:00
 locality = 'Auditório Carlos do Carmo, Lagoa'
 tags = ['artistica', 'teatro' , 'musica' , 'palavra']
 
+weight = 600
 +++
 {{% banner "intro" %}}
 ### CATEGORIA: PALAVRA, ILUSTRAÇÃO E MÚSICA 

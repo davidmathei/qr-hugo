@@ -10,7 +10,7 @@ datedesc = '24 de Setembro 2022'
 publishdate = 2022-08-10T00:00:00
 locality = 'Auditório Carlos do Carmo, Lagos'
 tags = ['artesparticipativas', 'multidisciplinar']
-
+weight = 700
 +++
 CATEGORIA: MULTIDISCIPLINAR
 {{% banner "ref1" %}}

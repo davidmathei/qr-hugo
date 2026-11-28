@@ -10,7 +10,7 @@ datedesc = '24 Abril 2025'
 publishdate = 2025-03-10T00:00:00
 locality = 'Auditório Carlos do Carmo, Lagos'
 tags = ['artesparticipativas', 'comunitaria']
-
+weoght = 500
 +++
 
 CATEGORIA: ARTE COMUNITÁRIA

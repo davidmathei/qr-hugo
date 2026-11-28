@@ -10,7 +10,7 @@ datedesc = 'Unknown'
 publishdate = 2025-03-10T00:00:00
 locality = 'Unknown'
 tags = ['artistica', 'teatro', 'palavra','musica']
-
+weight = 400
 +++
 ### SINOPSE:
 A criação do espectáculo “Inanna” parte do poema sumério, “A Descida de Inanna” (c. 3500 - 1600

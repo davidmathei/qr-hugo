@@ -10,7 +10,7 @@ datedesc = '17-18 de Março 2023'
 publishdate = 2023-03-10T00:00:00
 locality = 'Auditório Carlos do Carmo, Lagos'
 tags = ['artesparticipativas', 'multidisciplinar']
-
+weight = 1000
 +++
 CATEGORIA: MULTIDISCIPLINAR
 {{% banner "ser1" %}}

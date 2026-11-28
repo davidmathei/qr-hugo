@@ -2,6 +2,7 @@
 date = '2026-05-10T12:35:30+01:00'
 draft = false
 title = 'último posto de fronteira'
+weight = 300
 +++
 Vila do Bispo, o extremo sudoeste da Europa. Por muito tempo chamei-lhe o “Último Posto de Fronteira”. Um clima e uma paisagem únicos, um Algarve diferente e dicotómico, um ponto de passagem, de visita, ocasionalmente de fixação.
 Um dos aspectos fascinantes do concelho é a sua diversidade. Entre os que aqui permanecem encontramos um pouco de todo o mundo. Parece natural que assim seja, mas a verdade é que este recanto da Europa foi normalmente ponto de partida, não de chegada. É, por isso, extraordinário o número de culturas que aqui encontram abrigo e ajudam a formar uma comunidade que se reveste de um pluralismo cultural e de um multilinguismo singulares. Tive a oportunidade de conhecer e trabalhar com esta comunidade nos últimos dois anos na escola sede do concelho e de testemunhar a integração única destas comunidades.

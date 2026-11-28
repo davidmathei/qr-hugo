@@ -2,6 +2,7 @@
 date = '2026-05-10T12:35:17+01:00'
 draft = false
 title = '100 anos do comboio'
+weight = 200
 +++
 
 O Algarve é uma região de profundos contrastes. Do seu interior rural e desertificado, ao litoral sobrelotado de betão e casas de ocupação sazonal. São diferenças que moldam vivências que se fazem sentir em pleno século XXI, que ainda parece um futuro distante para grande parte da população residente. Os meios de comunicação evoluíram, o uso de transporte individual democratizou-se, e as diferenças atenuaram-se, mas a realidade não se alterou significativamente nas últimas décadas no que ao transporte colectivo diz respeito. Numa altura em que se fala insistentemente de electrificar a linha ferroviária, comemora-se em 2022 o centenário da chegada do comboio a Lagos, o ponto mais ocidental de tal caminho e um dos factores de ligação deste Algarve tão permanentemente sazonal. 

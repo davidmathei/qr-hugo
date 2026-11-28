@@ -11,7 +11,7 @@ publishdate = 2022-10-10T00:00:00
 locality = 'São Marcos da Serra, Vila do Bispo, Lagoa, Lagos'
 etaria = 'M/6'
 tags = ['artesvisuais', 'foto']
-
+weight = 500
 +++
 
 ## Trechos I

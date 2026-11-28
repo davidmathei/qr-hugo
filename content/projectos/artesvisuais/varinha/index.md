@@ -2,6 +2,7 @@
 date = '2026-05-10T12:35:39+01:00'
 draft = false
 title = 'Varinha Mágica'
+weight = 600
 +++
 A partir da vontade de conhecer e valorizar quem habita, vivencia e transforma cada local de Lagos, a Questão Repetida lançou um desafio a duas artistas:  a fotógrafa Telma Veríssimo e a ilustradora Mónica Catalá.
 Quem são as pessoas de cada lugar? Como se definem Almádena, Bensafrim e Odiáxere? Num Concelho tão profundamente pejado de diversidade humana, quem está por cá? As comunidades pequenas são enormes guardiãs de tanta sabedoria e que concentram sempre tantos mistérios. Quem os guarda?  

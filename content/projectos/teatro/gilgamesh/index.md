@@ -10,7 +10,7 @@ datedesc = 'Unknown'
 publishdate = 2025-03-10T00:00:00
 locality = 'Unknown'
 tags = ['artistica', 'teatro']
-
+weight = 100
 +++
 {{% banner "gilb" %}}
 ### CATEGORIA: PALAVRA, TEATRO DE SOMBRAS E MÚSICA 

@@ -2,6 +2,7 @@
 date = '2026-05-10T12:24:18+01:00'
 draft = false
 title = 'Era uma vez'
+weight = 200
 +++
 Uma menina procura estrelas. Um menino enfrenta uma bruxa. Duas histórias contadas e desenhadas ao vivo, e acompanhadas pela música de um cravo e uma viola da gamba. Neste espectáculo há fadas, gatos pretos, pão-de-ló de canela, arco-íris e, até, riachos falantes. Só não temos é um dragão. Sim... Desta vez, não temos dragões!...
 
