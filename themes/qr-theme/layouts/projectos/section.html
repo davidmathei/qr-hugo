@@ -21,6 +21,7 @@
      </div>
   {{ end }}
  </div> 
+  {{ if eq .Parent.Section  "projectos" }}
   {{ $pages := .Parent.Pages.ByWeight.Reverse }}
 
   <div class="pncontainer">
@@ -31,4 +32,5 @@
     <a class="nlink" href="{{.RelPermalink}}">{{.LinkTitle}}&nbsp;&#8658;</a>
   {{ end }}
   </div>
+  {{end}}
 {{ end }}
